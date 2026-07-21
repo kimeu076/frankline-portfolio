@@ -40,13 +40,13 @@ export default function Navbar() {
             🌙
           </button> */}
 
-          <a
+          {/* <a
             href="/resume/Frankline-Kimeu-Mutwa-CV.pdf"
             className="bg-blue-600 hover:bg-blue-700 transition text-white px-5 py-2 rounded-xl flex items-center gap-2"
           >
             <Download size={18} />
             Resume
-          </a>
+          </a> */}
         </div>
 
         <button
